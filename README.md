@@ -54,5 +54,10 @@ Features include:
 - GitHub: [@Ali-S-P-01](https://github.com/Ali-S-P-01)
 
 ---
+## 🌐 My Portfolio
+
+Check out my personal portfolio website to learn more about me, my skills, and my projects.
+
+[Visit My Portfolio](YOUR_WEBSITE_URL)
 
 *Backend-focused. Always learning, always building.*
