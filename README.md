@@ -52,7 +52,7 @@ I'm currently developing my skills in Python, Django, and Django REST Framework.
 ## Connect
 
 - **Portfolio:** [Visit my website](https://harmonious-crumble-e105e9.netlify.app/)
-- **GitHub:** [@Ali-S-P-01](https://github.com/Ali-S-P-01)
+- **GitHub:** [@AliSaghi-11310](https://github.com/AliSaghi-11310)
 - **Email:** [alisaghi91426@gmail.com](mailto:your-email@example.com)
 
 ---
