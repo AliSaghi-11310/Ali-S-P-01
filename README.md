@@ -60,4 +60,12 @@ Check out my personal portfolio website to learn more about me, my skills, and m
 
 [Visit My Portfolio](https://harmonious-crumble-e105e9.netlify.app)
 
+<h3 align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=00FF99&center=true&vCenter=true&width=600&lines=Python+Backend+Developer;Learning+Django+%26+REST+APIs;Building+and+Improving+Projects" alt="Typing SVG" />
+</h3>
+<h3 align="center">Technologies & Tools</h3>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,django,html,css,js,git,github,vscode&theme=dark" />
+</p>
 *Backend-focused. Always learning, always building.*
