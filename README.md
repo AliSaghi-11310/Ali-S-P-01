@@ -59,7 +59,7 @@ I'm currently developing my skills in Python, Django, and Django REST Framework.
 
 - **Portfolio:** [Visit my website](YOUR_WEBSITE_URL)
 - **GitHub:** [@Ali-S-P-01](https://github.com/Ali-S-P-01)
-- **Email:** [your-email@example.com](mailto:your-email@example.com)
+- **Email:** [alisaghi91426@gmail.com](mailto:your-email@example.com)
 
 ---
 
