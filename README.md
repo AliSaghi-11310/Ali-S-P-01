@@ -48,19 +48,11 @@ I'm currently developing my skills in Python, Django, and Django REST Framework.
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
 
-## GitHub Stats
 
-<div align="center">
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Ali-S-P-01&show_icons=true&hide_title=true&theme=transparent&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Ali-S-P-01&layout=compact&theme=transparent&hide_border=true)
-
-</div>
 
 ## Connect
 
-- **Portfolio:** [Visit my website](YOUR_WEBSITE_URL)
+- **Portfolio:** [Visit my website](https://harmonious-crumble-e105e9.netlify.app/)
 - **GitHub:** [@Ali-S-P-01](https://github.com/Ali-S-P-01)
 - **Email:** [alisaghi91426@gmail.com](mailto:your-email@example.com)
 
