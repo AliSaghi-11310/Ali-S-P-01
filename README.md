@@ -38,18 +38,22 @@ I enjoy learning new technologies, solving problems, and building real-world pro
 
 ---
 
+
 ### 📊 GitHub Statistics
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=AliSaghi-11310&show_icons=true&theme=github_dark&hide_border=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AliSaghi-11310&layout=compact&theme=github_dark&hide_border=true" />
+  <img height="165"
+    src="https://github-stats-extended.vercel.app/api?username=AliSaghi-11310&show_icons=true&theme=github_dark&hide_border=true"
+  />
+  <img height="165"
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=AliSaghi-11310&layout=compact&theme=github_dark&hide_border=true"
+  />
 </p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=AliSaghi-11310&theme=github-dark-blue&hide_border=true" />
 </p>
 
----
 
 ### 🎯 Current Goals
 
