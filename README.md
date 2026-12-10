@@ -40,10 +40,14 @@ I enjoy learning new technologies, solving problems, and building real-world pro
 
 
 
+
 ### 📈 My GitHub Activity
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=AliSaghi-11310&bg_color=0d1117&color=58a6ff&line=8957e5&point=ffffff&area=true&hide_border=true&custom_title=Contribution%20Activity" width="100%" />
+  <img
+    src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=AliSaghi-11310&bg_color=0d1117&color=58a6ff&line=8957e5&point=ffffff&area=true&hide_border=true&custom_title=My%20Contribution%20Graph"
+    width="100%"
+  />
 </p>
 
 <p align="center">
