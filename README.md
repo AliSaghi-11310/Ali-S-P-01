@@ -70,7 +70,7 @@ I enjoy learning new technologies, solving problems, and building real-world pro
 ### 📫 Connect With Me
 
 <p>
-  <a href="https://harmonious-crumble-e105e9.netlify.app/">
+  <a href="https://hilarious-cactus-4f16fe.netlify.app">
     <img src="https://img.shields.io/badge/Personal%20Website-0A0A0A?style=for-the-badge&logo=googlechrome&logoColor=white" />
   </a>
 </p>
