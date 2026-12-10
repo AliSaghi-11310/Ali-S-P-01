@@ -1,64 +1,80 @@
-<div align="center">
+# 👋 Hey, I'm Ali!
 
-# Ali
-### Python Backend Developer
+### 💻 Backend Developer
 
-Building reliable backends, one project at a time.
+I'm a developer interested in building web applications and creating efficient backend systems.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20My%20Website-0A7A5A?style=flat-square&logo=googlechrome&logoColor=white)](https://harmonious-crumble-e105e9.netlify.app/)
-[![GitHub](https://img.shields.io/badge/GitHub-AliSaghi--11310-181717?style=flat-square&logo=github)](https://github.com/AliSaghi-11310)
-</div>
+I have experience with **HTML, CSS, JavaScript, and React**, and I'm currently focusing on **Python and Django** to improve my backend development skills.
 
----
-
-## About Me
-
-I'm a Python Backend Developer focused on building practical, reliable, and maintainable web applications.
-
-I'm currently developing my skills in Python, Django, and Django REST Framework. I enjoy learning by building projects, solving problems, and understanding how things work under the hood.
-
-- Focused on backend development and REST APIs
-- Learning Django and Django REST Framework
-- Familiar with HTML, CSS, and JavaScript
-- Exploring React and modern frontend workflows
-- Interested in chess, movies, TV series, and anime
-
-## Tech Stack
-
-### Backend
-
-### Backend
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
-![Django REST Framework](https://img.shields.io/badge/Django%20REST%20Framework-A30000?style=flat-square&logo=django&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-
-### Frontend
-
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-
-### Tools
-
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
-
-
-
-## Connect
-
-- **Portfolio:** [Visit my website](https://harmonious-crumble-e105e9.netlify.app/)
-- **GitHub:** [@AliSaghi-11310](https://github.com/AliSaghi-11310)
-- **Email:** [alisaghi91426@gmail.com](mailto:your-email@example.com)
+I enjoy learning new technologies, solving problems, and building real-world projects.
 
 ---
 
-<div align="center">
+### 🚀 About Me
 
-*Always learning. Always building.*
+- 💻 Backend Developer
+- 🐍 Working with Python & Django
+- 🌐 Familiar with HTML, CSS, JavaScript & React
+- 🗄️ Interested in Databases and REST APIs
+- ♟️ Chess enthusiast
+- 🎬 Movie, TV Series & Anime lover
+- 📚 Always learning and improving
 
-</div>
+---
+
+### 🛠️ Tech Stack
+
+**Languages & Frameworks**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,django,html,css,js,react,cpp" />
+</p>
+
+**Tools & Technologies**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,postgresql,sqlite" />
+</p>
+
+---
+
+### 📊 GitHub Statistics
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=AliSaghi-11310&show_icons=true&theme=github_dark&hide_border=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AliSaghi-11310&layout=compact&theme=github_dark&hide_border=true" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=AliSaghi-11310&theme=github-dark-blue&hide_border=true" />
+</p>
+
+---
+
+### 🎯 Current Goals
+
+- Deepen my knowledge of Python and Django
+- Build powerful backend applications
+- Improve my API development skills
+- Learn more about databases and software architecture
+- Build useful and real-world projects
+
+---
+
+### 📫 Connect With Me
+
+<p>
+  <a href="https://github.com/AliSaghi-11310">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
+
+---
+
+<p align="center">
+  <i>"Code. Learn. Build. Repeat."</i>
+</p>
+
+<p align="center">
+  ⭐ Thanks for visiting my profile!
+</p>
